@@ -3,7 +3,7 @@
   "store_name": "Nimbus App Store",
   "store_description": "Snap packages for the Nimbus appliance \u2014 AI agents and assistants published to the Snap Store.",
   "base_url": "https://raw.githubusercontent.com/kenvandine/nimbus-app-store/main",
-  "updated_at": "2026-12-10T23:42:10Z",
+  "updated_at": "2026-12-12T00:04:10Z",
   "snaps": [
     {
       "name": "hermes-agent",
